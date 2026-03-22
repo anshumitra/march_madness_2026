@@ -1,0 +1,39 @@
+{
+  "power_rankings": {
+    "description": "ESPN Round of 32 power rankings combined with KenPom data",
+    "teams": [
+      {"rank": 1, "team": "Arizona", "seed": 1, "region": "West", "record": "32-2", "kenpom_rank": 2, "strengths": ["Balanced offense", "39% 3PT over 10-game win streak", "Jaden Bradley leadership", "Koa Peat emerging star"], "weaknesses": ["Tournament pressure as top seed"]},
+      {"rank": 2, "team": "Duke", "seed": 1, "region": "East", "record": "32-2", "kenpom_rank": 1, "strengths": ["Elite defense", "#2 defensive efficiency", "#4 offensive efficiency", "Cameron Boozer dominance"], "weaknesses": ["Missing Patrick Ngongba and Caleb Foster", "Struggled vs Siena in R1"]},
+      {"rank": 3, "team": "Florida", "seed": 1, "region": "South", "record": "26-7", "kenpom_rank": 4, "strengths": ["Won 13 of 14", "Multiple 19+ point victories", "Dominant scoring 114pts vs PVAM"], "weaknesses": ["7 losses on record", "SEC competition"]},
+      {"rank": 4, "team": "Michigan", "seed": 1, "region": "Midwest", "record": "31-3", "kenpom_rank": 3, "strengths": ["Big Ten champs", "46% 3PT shooting", "Strong frontcourt", "Yaxel Lendeborg defense"], "weaknesses": ["Untested in tournament"]},
+      {"rank": 5, "team": "Houston", "seed": 2, "region": "South", "record": "28-6", "kenpom_rank": 5, "strengths": ["Suffocating defense", "Kingston Flemings emerging", "Tournament pedigree"], "weaknesses": ["Offensive limitations"]},
+      {"rank": 6, "team": "Iowa State", "seed": 2, "region": "Midwest", "record": "27-7", "kenpom_rank": 6, "strengths": ["Milan Momcilovic 49.6% 3PT", "Tamin Lipsey floor general"], "weaknesses": ["Joshua Jefferson ankle injury concerns"]},
+      {"rank": 7, "team": "Illinois", "seed": 3, "region": "South", "record": "24-8", "kenpom_rank": 7, "strengths": ["Best offense nationally", "197 PPP in second half vs Penn", "Christian Anderson elite"], "weaknesses": ["8 losses", "Defensive inconsistency"]},
+      {"rank": 8, "team": "Purdue", "seed": 2, "region": "West", "record": "27-8", "kenpom_rank": 8, "strengths": ["Big Ten tournament champs", "Braden Smith 26pts 8ast vs Queens", "5-game win streak"], "weaknesses": ["December slump history"]},
+      {"rank": 9, "team": "St. John's", "seed": 5, "region": "East", "record": "28-6", "kenpom_rank": 18, "strengths": ["20-1 streak", "11 wins by 20+", "Improved offensive chemistry"], "weaknesses": ["Seeded 5th despite elite record"]},
+      {"rank": 10, "team": "UConn", "seed": 2, "region": "East", "record": "29-5", "kenpom_rank": 10, "strengths": ["Two-time defending champ potential", "Tarris Reed 31pts 27reb vs Furman", "Alex Karaban experience"], "weaknesses": ["Didn't dominate R1"]},
+      {"rank": 11, "team": "Michigan State", "seed": 3, "region": "East", "record": "25-7", "kenpom_rank": 9, "strengths": ["50% 3PT in R1", "Izzo tournament coaching"], "weaknesses": ["Inconsistency"]},
+      {"rank": 12, "team": "Arkansas", "seed": 4, "region": "West", "record": "26-8", "kenpom_rank": 16, "strengths": ["SEC tournament champs", "Darius Acuff Jr exceptional", "6-game win streak", "Meleek Thomas 49% 3PT SEC"], "weaknesses": ["8 losses"]},
+      {"rank": 13, "team": "Nebraska", "seed": 4, "region": "South", "record": "26-6", "kenpom_rank": 13, "strengths": ["Elite Big Ten defense", "First tourney win ever", "Pryce Sandfort 40% 3PT"], "weaknesses": ["Tournament inexperience"]},
+      {"rank": 14, "team": "Vanderbilt", "seed": 5, "region": "South", "record": "26-8", "kenpom_rank": 17, "strengths": ["Tyler Tanner scoring 13-3 when 20+", "Underseeded by committee"], "weaknesses": ["Tanner-dependent"]},
+      {"rank": 15, "team": "Virginia", "seed": 3, "region": "Midwest", "record": "29-5", "kenpom_rank": 12, "strengths": ["Modern offense under Odom", "13 threes vs Wright State"], "weaknesses": ["Style can be neutralized"]},
+      {"rank": 16, "team": "Gonzaga", "seed": 3, "region": "West", "record": "30-3", "kenpom_rank": 11, "strengths": ["Graham Ike 19pts 8reb", "9th adjusted defense"], "weaknesses": ["33.5% 3PT shooting"]},
+      {"rank": 17, "team": "Alabama", "seed": 4, "region": "Midwest", "record": "23-9", "kenpom_rank": 14, "strengths": ["Highest scoring 91.7 PPG", "Athletic roster"], "weaknesses": ["Lost Aden Holloway to legal issues", "Poor 3PT without him"]},
+      {"rank": 18, "team": "Texas Tech", "seed": 5, "region": "Midwest", "record": "22-10", "kenpom_rank": 19, "strengths": ["3rd adjusted offensive efficiency", "Keaton Wagler + Boopie Miller"], "weaknesses": ["Missing JT Toppin"]},
+      {"rank": 19, "team": "Kansas", "seed": 4, "region": "East", "record": "23-10", "kenpom_rank": 15, "strengths": ["Darryn Peterson 28pts vs CalBaptist", "Flory Bidunga defense"], "weaknesses": ["Inconsistent season", "10 losses"]},
+      {"rank": 20, "team": "Kentucky", "seed": 7, "region": "Midwest", "record": "21-12", "kenpom_rank": 20, "strengths": ["Otega Oweh 35pts career-high in OT win"], "weaknesses": ["12 losses", "Chaotic/inconsistent"]},
+      {"rank": 21, "team": "Tennessee", "seed": 6, "region": "Midwest", "record": "23-10", "kenpom_rank": 21, "strengths": ["#1 offensive rebounding", "Top-10 defense recently", "Nate Ament 20.4 PPG"], "weaknesses": ["Recent inconsistency"]},
+      {"rank": 22, "team": "Louisville", "seed": 6, "region": "East", "record": "24-10", "kenpom_rank": 22, "strengths": ["Balanced scoring", "Isaac McKneely 7 threes in R1"], "weaknesses": ["Without Mikel Brown Jr most of season"]},
+      {"rank": 23, "team": "Miami (FL)", "seed": 7, "region": "West", "record": "22-11", "kenpom_rank": 23, "strengths": ["Malik Reneau 24pts 8reb", "Coach Jai Lucas energy"], "weaknesses": ["First tourney in 3 years"]},
+      {"rank": 24, "team": "UCLA", "seed": 7, "region": "East", "record": "22-11", "kenpom_rank": 24, "strengths": ["Suffocating defense", "13 steals 9 blocks vs UCF"], "weaknesses": ["Without Tyler Bilodeau", "Offensive struggles"]},
+      {"rank": 25, "team": "Saint Louis", "seed": 9, "region": "Midwest", "record": "24-10", "kenpom_rank": 30, "strengths": ["128 PPP vs Georgia", "6 players 37%+ from 3"], "weaknesses": ["Mid-major depth concerns"]},
+      {"rank": 26, "team": "VCU", "seed": 11, "region": "South", "record": "23-11", "kenpom_rank": 35, "strengths": ["Terrence Hill Jr 34pts", "19-point comeback vs UNC", "7-game win streak"], "weaknesses": ["11 losses", "Low seed"]},
+      {"rank": 27, "team": "Texas", "seed": 11, "region": "West", "record": "20-14", "kenpom_rank": 32, "strengths": ["Beat BYU/Dybantsa", "Play-in momentum"], "weaknesses": ["14 losses"]},
+      {"rank": 28, "team": "High Point", "seed": 12, "region": "West", "record": "29-5", "kenpom_rank": 60, "strengths": ["Chase Johnston clutch", "Cinderella momentum"], "weaknesses": ["Mid-major competition level"]},
+      {"rank": 29, "team": "Utah State", "seed": 9, "region": "West", "record": "25-9", "kenpom_rank": 38, "strengths": ["MJ Collins Jr clutch", "Beat Villanova"], "weaknesses": ["Facing Arizona"]},
+      {"rank": 30, "team": "Iowa", "seed": 9, "region": "South", "record": "22-12", "kenpom_rank": 33, "strengths": ["Bennett Stirtz 20 PPG", "Outrebounded Clemson 40-27"], "weaknesses": ["Facing Florida"]},
+      {"rank": 31, "team": "TCU", "seed": 9, "region": "East", "record": "21-13", "kenpom_rank": 36, "strengths": ["Xavier Edmonds clutch"], "weaknesses": ["Facing Duke"]},
+      {"rank": 32, "team": "Texas A&M", "seed": 10, "region": "South", "record": "21-13", "kenpom_rank": 28, "strengths": ["Rashaun Agee 22pts", "Held Saint Mary's to season-low"], "weaknesses": ["Facing Houston"]}
+    ]
+  }
+}

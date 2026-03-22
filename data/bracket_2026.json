@@ -1,0 +1,82 @@
+{
+  "tournament_year": 2026,
+  "status": "Second Round (March 21-22)",
+  "regions": {
+    "East": {
+      "location": "TBD",
+      "matchups": [
+        {"seed_high": 1, "team_high": "Duke", "record_high": "32-2", "seed_low": 16, "team_low": "Siena", "r1_score": "71-65", "r1_winner": "Duke"},
+        {"seed_high": 8, "team_high": "Ohio State", "record_high": "22-12", "seed_low": 9, "team_low": "TCU", "r1_score": "66-64", "r1_winner": "TCU"},
+        {"seed_high": 5, "team_high": "St. John's", "record_high": "28-6", "seed_low": 12, "team_low": "Northern Iowa", "r1_score": "79-53", "r1_winner": "St. John's"},
+        {"seed_high": 4, "team_high": "Kansas", "record_high": "23-10", "seed_low": 13, "team_low": "Cal Baptist", "r1_score": "68-60", "r1_winner": "Kansas"},
+        {"seed_high": 6, "team_high": "Louisville", "record_high": "24-10", "seed_low": 11, "team_low": "South Florida", "r1_score": "83-79", "r1_winner": "Louisville"},
+        {"seed_high": 3, "team_high": "Michigan State", "record_high": "25-7", "seed_low": 14, "team_low": "North Dakota State", "r1_score": "TBD", "r1_winner": "Michigan State"},
+        {"seed_high": 7, "team_high": "UCLA", "record_high": "22-11", "seed_low": 10, "team_low": "UCF", "r1_score": "75-71", "r1_winner": "UCLA"},
+        {"seed_high": 2, "team_high": "UConn", "record_high": "29-5", "seed_low": 15, "team_low": "Furman", "r1_score": "82-71", "r1_winner": "UConn"}
+      ],
+      "second_round": [
+        {"team_a": "Duke", "seed_a": 1, "team_b": "TCU", "seed_b": 9},
+        {"team_a": "St. John's", "seed_a": 5, "team_b": "Kansas", "seed_b": 4},
+        {"team_a": "Louisville", "seed_a": 6, "team_b": "Michigan State", "seed_b": 3},
+        {"team_a": "UCLA", "seed_a": 7, "team_b": "UConn", "seed_b": 2}
+      ]
+    },
+    "West": {
+      "location": "TBD",
+      "matchups": [
+        {"seed_high": 1, "team_high": "Arizona", "record_high": "32-2", "seed_low": 16, "team_low": "LIU", "r1_score": "TBD", "r1_winner": "Arizona"},
+        {"seed_high": 8, "team_high": "Villanova", "record_high": "20-13", "seed_low": 9, "team_low": "Utah State", "r1_score": "86-76", "r1_winner": "Utah State"},
+        {"seed_high": 5, "team_high": "Wisconsin", "record_high": "23-10", "seed_low": 12, "team_low": "High Point", "r1_score": "83-82", "r1_winner": "High Point"},
+        {"seed_high": 4, "team_high": "Arkansas", "record_high": "26-8", "seed_low": 13, "team_low": "Hawaii", "r1_score": "TBD", "r1_winner": "Arkansas"},
+        {"seed_high": 6, "team_high": "BYU", "record_high": "24-10", "seed_low": 11, "team_low": "Texas", "r1_score": "79-71", "r1_winner": "Texas"},
+        {"seed_high": 3, "team_high": "Gonzaga", "record_high": "30-3", "seed_low": 14, "team_low": "Kennesaw State", "r1_score": "73-64", "r1_winner": "Gonzaga"},
+        {"seed_high": 7, "team_high": "Miami (FL)", "record_high": "22-11", "seed_low": 10, "team_low": "Missouri", "r1_score": "80-66", "r1_winner": "Miami (FL)"},
+        {"seed_high": 2, "team_high": "Purdue", "record_high": "27-8", "seed_low": 15, "team_low": "Queens", "r1_score": "104-71", "r1_winner": "Purdue"}
+      ],
+      "second_round": [
+        {"team_a": "Arizona", "seed_a": 1, "team_b": "Utah State", "seed_b": 9},
+        {"team_a": "High Point", "seed_a": 12, "team_b": "Arkansas", "seed_b": 4},
+        {"team_a": "Texas", "seed_a": 11, "team_b": "Gonzaga", "seed_b": 3},
+        {"team_a": "Miami (FL)", "seed_a": 7, "team_b": "Purdue", "seed_b": 2}
+      ]
+    },
+    "Midwest": {
+      "location": "TBD",
+      "matchups": [
+        {"seed_high": 1, "team_high": "Michigan", "record_high": "31-3", "seed_low": 16, "team_low": "Howard", "r1_score": "TBD", "r1_winner": "Michigan"},
+        {"seed_high": 8, "team_high": "Georgia", "record_high": "20-13", "seed_low": 9, "team_low": "Saint Louis", "r1_score": "TBD", "r1_winner": "Saint Louis"},
+        {"seed_high": 5, "team_high": "Texas Tech", "record_high": "22-10", "seed_low": 12, "team_low": "Akron", "r1_score": "TBD", "r1_winner": "Texas Tech"},
+        {"seed_high": 4, "team_high": "Alabama", "record_high": "23-9", "seed_low": 13, "team_low": "Hofstra", "r1_score": "TBD", "r1_winner": "Alabama"},
+        {"seed_high": 6, "team_high": "Tennessee", "record_high": "23-10", "seed_low": 11, "team_low": "SMU", "r1_score": "78-56", "r1_winner": "Tennessee"},
+        {"seed_high": 3, "team_high": "Virginia", "record_high": "29-5", "seed_low": 14, "team_low": "Wright State", "r1_score": "TBD", "r1_winner": "Virginia"},
+        {"seed_high": 7, "team_high": "Kentucky", "record_high": "21-12", "seed_low": 10, "team_low": "Santa Clara", "r1_score": "TBD", "r1_winner": "Kentucky"},
+        {"seed_high": 2, "team_high": "Iowa State", "record_high": "27-7", "seed_low": 15, "team_low": "Tennessee State", "r1_score": "TBD", "r1_winner": "Iowa State"}
+      ],
+      "second_round": [
+        {"team_a": "Michigan", "seed_a": 1, "team_b": "Saint Louis", "seed_b": 9},
+        {"team_a": "Texas Tech", "seed_a": 5, "team_b": "Alabama", "seed_b": 4},
+        {"team_a": "Tennessee", "seed_a": 6, "team_b": "Virginia", "seed_b": 3},
+        {"team_a": "Kentucky", "seed_a": 7, "team_b": "Iowa State", "seed_b": 2}
+      ]
+    },
+    "South": {
+      "location": "TBD",
+      "matchups": [
+        {"seed_high": 1, "team_high": "Florida", "record_high": "26-7", "seed_low": 16, "team_low": "Prairie View A&M", "r1_score": "114-55", "r1_winner": "Florida"},
+        {"seed_high": 8, "team_high": "Clemson", "record_high": "21-12", "seed_low": 9, "team_low": "Iowa", "r1_score": "67-61", "r1_winner": "Iowa"},
+        {"seed_high": 5, "team_high": "Vanderbilt", "record_high": "26-8", "seed_low": 12, "team_low": "McNeese", "r1_score": "78-68", "r1_winner": "Vanderbilt"},
+        {"seed_high": 4, "team_high": "Nebraska", "record_high": "26-6", "seed_low": 13, "team_low": "Troy", "r1_score": "TBD", "r1_winner": "Nebraska"},
+        {"seed_high": 6, "team_high": "North Carolina", "record_high": "22-11", "seed_low": 11, "team_low": "VCU", "r1_score": "82-78 OT", "r1_winner": "VCU"},
+        {"seed_high": 3, "team_high": "Illinois", "record_high": "24-8", "seed_low": 14, "team_low": "Penn", "r1_score": "TBD", "r1_winner": "Illinois"},
+        {"seed_high": 7, "team_high": "Saint Mary's", "record_high": "26-6", "seed_low": 10, "team_low": "Texas A&M", "r1_score": "63-50", "r1_winner": "Texas A&M"},
+        {"seed_high": 2, "team_high": "Houston", "record_high": "28-6", "seed_low": 15, "team_low": "Idaho", "r1_score": "TBD", "r1_winner": "Houston"}
+      ],
+      "second_round": [
+        {"team_a": "Florida", "seed_a": 1, "team_b": "Iowa", "seed_b": 9},
+        {"team_a": "Vanderbilt", "seed_a": 5, "team_b": "Nebraska", "seed_b": 4},
+        {"team_a": "VCU", "seed_a": 11, "team_b": "Illinois", "seed_b": 3},
+        {"team_a": "Texas A&M", "seed_a": 10, "team_b": "Houston", "seed_b": 2}
+      ]
+    }
+  }
+}

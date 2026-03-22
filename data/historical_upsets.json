@@ -1,0 +1,41 @@
+{
+  "seed_matchup_history": {
+    "description": "Historical upset rates by seed matchup (1985-2025, ~160 games each)",
+    "matchups": [
+      {"higher_seed": 1, "lower_seed": 16, "upset_pct": 1.25, "upsets": 2, "games": 160, "note": "UMBC over Virginia 2018, FDU over Purdue 2023"},
+      {"higher_seed": 2, "lower_seed": 15, "upset_pct": 6.88, "upsets": 11, "games": 160, "note": "Notable: Oral Roberts over Ohio State 2021, Saint Peter's over Kentucky 2022"},
+      {"higher_seed": 3, "lower_seed": 14, "upset_pct": 15.0, "upsets": 24, "games": 160, "note": "Happens roughly once every 6-7 games"},
+      {"higher_seed": 4, "lower_seed": 13, "upset_pct": 20.63, "upsets": 33, "games": 160, "note": "About 1 in 5 chance"},
+      {"higher_seed": 5, "lower_seed": 12, "upset_pct": 35.63, "upsets": 57, "games": 160, "note": "Classic upset - over 1 in 3. High Point did it in 2026"},
+      {"higher_seed": 6, "lower_seed": 11, "upset_pct": 36.25, "upsets": 58, "games": 160, "note": "Slightly higher than 5v12. VCU and Texas did it in 2026"},
+      {"higher_seed": 7, "lower_seed": 10, "upset_pct": 37.5, "upsets": 60, "games": 160, "note": "Texas A&M over Saint Mary's in 2026"},
+      {"higher_seed": 8, "lower_seed": 9, "upset_pct": 44.38, "upsets": 71, "games": 160, "note": "Essentially a coin flip. TCU, Iowa, Utah State, Saint Louis won as 9-seeds in 2026"}
+    ]
+  },
+  "round_upset_rates": {
+    "first_round": 20.02,
+    "second_round": 19.89,
+    "sweet_sixteen": 21.02,
+    "elite_eight": 18.5,
+    "final_four": 15.0
+  },
+  "championship_rules": {
+    "kenpom_30_year_rule": "No team has won it all without finishing top 40 offense AND top 25 defense in 30 years",
+    "teams_passing_rule_2026": ["Duke", "Arizona", "Michigan", "Florida", "Houston", "UConn", "Iowa State", "Purdue", "Illinois", "Michigan State", "Virginia"],
+    "one_seed_championship_rate": "60% of champions since 1985 have been 1-seeds",
+    "two_seed_championship_rate": "20% of champions have been 2-seeds",
+    "lowest_seed_champion": "8-seed Villanova (1985)"
+  },
+  "key_patterns": [
+    "1-seeds have lost about once every other year in the second round",
+    "At least one 12-seed upsets a 5-seed nearly every year (happened in 2026: High Point over Wisconsin)",
+    "11-seeds making the Sweet 16 is common (2 upsets in 2026 R1)",
+    "Teams on hot streaks of 5+ wins entering tournament historically overperform their seed",
+    "Teams missing key players mid-tournament consistently underperform (relevant: Duke missing Ngongba/Foster)",
+    "First-time tournament teams (Nebraska) historically struggle in later rounds",
+    "SEC and Big Ten conferences have dominated recent tournaments",
+    "Mid-major Cinderellas rarely survive past Sweet 16",
+    "Teams with elite defense and at least average offense outperform teams with elite offense and weak defense",
+    "Experience matters: teams with multiple seniors/tournament veterans advance further"
+  ]
+}

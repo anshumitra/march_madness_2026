@@ -1,0 +1,19 @@
+{
+  "name": "march-madness-2026",
+  "version": "1.0.0",
+  "description": "AI agent team for predicting the 2026 March Madness bracket. Features 6 specialized agents that analyze team statistics, player matchups, historical trends, momentum narratives, and synthesize predictions into a championship bracket.",
+  "agents": [
+    ".claude/agents/data-analyst.md",
+    ".claude/agents/historical-trends.md",
+    ".claude/agents/player-scout.md",
+    ".claude/agents/matchup-analyzer.md",
+    ".claude/agents/momentum-tracker.md",
+    ".claude/agents/bracket-predictor.md"
+  ],
+  "skills": [
+    ".claude/skills/predict-bracket.md"
+  ],
+  "commands": [
+    ".claude/commands/predict.md"
+  ]
+}
